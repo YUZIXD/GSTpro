@@ -1,0 +1,13 @@
+{
+  "Dataset1": {
+    "data_name": "Vis_DLPFC",
+    "data_type": "Visium",
+    "data_path": "~/datasets/Vis_DLPFC/",
+    "data_ids": [
+      151507, 151508, 151509, 151510, 151669, 151670, 151671, 151672, 151673,
+      151674, 151675, 151676
+    ],
+    "drop_feat_ratio": 0.1,
+    "drop_edge_ratio": 0.4
+  }
+}
